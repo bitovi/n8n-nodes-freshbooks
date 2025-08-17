@@ -1,6 +1,6 @@
 {
   "name": "@bitovi/n8n-nodes-freshbooks",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "N8N node to connect to FreshBooks",
   "keywords": [
     "n8n-community-node-package"
@@ -36,7 +36,7 @@
   "n8n": {
     "n8nNodesApiVersion": 1,
     "credentials": [
-      "dist/credentials/FreshBooksCredentialsApi.credentials.js"
+      "dist/credentials/FreshBooksOAuth2Api.credentials.js"
     ],
     "nodes": [
       "dist/nodes/FreshBooks/FreshBooks.node.js"
